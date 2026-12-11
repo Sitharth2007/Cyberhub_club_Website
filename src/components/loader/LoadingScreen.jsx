@@ -92,11 +92,6 @@ export function LoadingScreen({ onComplete }) {
     };
   }, [onComplete, prefersReduced]);
 
-  const handleSkip = () => {
-    setExiting(true);
-    setTimeout(onComplete, 180);
-  };
-
   return (
     <motion.div
       role="status"
@@ -119,15 +114,6 @@ export function LoadingScreen({ onComplete }) {
           />
         </div>
       )}
-
-      {/* Skip button in top-right corner */}
-      <button
-        type="button"
-        onClick={handleSkip}
-        className="absolute right-4 top-4 z-20 rounded-lg border border-white/20 bg-dark-panel/90 px-3.5 py-1.5 font-mono text-xs font-medium tracking-wider text-on-dark transition hover:border-dark-blue hover:text-dark-blue sm:right-6 sm:top-6"
-      >
-        Skip &rarr;
-      </button>
 
       {/* Stage 3+ floating particles */}
       {stage >= 3 && stage < 6 && (
