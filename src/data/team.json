@@ -1,0 +1,327 @@
+{
+  "facultyAdvisors": [
+    {
+      "id": "2693371984",
+      "name": "Dr. Suresh Kumar ",
+      "role": "Associate Professor",
+      "department": "Department of Computer Science & Engineering",
+      "bio": "",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-faculty-1"
+    },
+    {
+      "id": "2645681985",
+      "name": "DR. POORANI S",
+      "role": "Associate Professor",
+      "department": "Department of Computer Science and Engineering",
+      "bio": "Mentors the club's cloud security and digital forensics squads alongside lab infrastructure.",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-faculty-2"
+    }
+  ],
+  "coreTeam": [
+    {
+      "id": "tm-1",
+      "name": "Ajay Krishnan",
+      "role": "President",
+      "domain": "Core",
+      "department": "CSE • 4th Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-1"
+    },
+    {
+      "id": "tm-2",
+      "name": "Fuzayl Ameen",
+      "role": "Vice President",
+      "domain": "Core",
+      "department": "CSE • 4th Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-2"
+    },
+    {
+      "id": "tm-3",
+      "name": "Amirthavarshini J ",
+      "role": "Technical Director",
+      "domain": "Core",
+      "department": "CSE • 4th Year",
+      "photo": " /images/team/Amirtha_Varshini.jpeg",
+      "linkedin": "https://linkedin.com/in/placeholder-3",
+      "github": "https://github.com/placeholder-3"
+    },
+    {
+      "id": "tm-4",
+      "name": "Abhijit ",
+      "role": "Chairperson",
+      "domain": "Core",
+      "department": "CSE • 4th Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-4"
+    },
+    {
+      "id": "tm-5",
+      "name": "Muthuveeran",
+      "role": "Vice Chairperson",
+      "domain": "Core",
+      "department": "CSE • 4th Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-5"
+    },
+    {
+      "id": "tm-6",
+      "name": "Anjali E",
+      "role": "Operation Coordinator",
+      "domain": "Core",
+      "department": "CSE • 4th Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-6"
+    },
+    {
+      "id": "tm-7",
+      "name": "Sitharth A",
+      "role": "Technical Lead",
+      "domain": "Tech",
+      "department": "CSE • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-7",
+      "github": "https://github.com/placeholder-7"
+    },
+    {
+      "id": "tm-9",
+      "name": "Vishal D",
+      "role": "Technical Executive",
+      "domain": "Tech",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-10",
+      "name": "Charulathaa SR",
+      "role": "Technical Executive",
+      "domain": "Tech",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-11",
+      "name": "Aswin",
+      "role": "Technical Executive",
+      "domain": "Tech",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-12",
+      "name": "Killivalavan G ",
+      "role": "Technical Executive",
+      "domain": "Tech",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },{
+      "id": "tm-13",
+      "name": "Ghoutham Ravichandran ",
+      "role": "Marketing Team Lead",
+      "domain": "Marketing",
+      "department": "CSE • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-14",
+      "name": "Sreesha S ",
+      "role": "Marketing Executive",
+      "domain": "Marketing",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-15",
+      "name": "Athiya badar J. B",
+      "role": "Marketing Executive",
+      "domain": "Marketing",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-16",
+      "name": "Aadithya K",
+      "role": "Marketing Executive",
+      "domain": "Marketing",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-17",
+      "name": "MAREESHWARI M ",
+      "role": "Content Team Lead",
+      "domain": "Content",
+      "department": "AIDS • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-18",
+      "name": "HARSITHA DEV VENDHAN",
+      "role": "Content Executive",
+      "domain": "Content",
+      "department": "AIDS • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-19",
+      "name": "Yaashika N ",
+      "role": "Content Executive",
+      "domain": "Content",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-20",
+      "name": "Lavanya J ",
+      "role": "Content Executive",
+      "domain": "Content",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-21",
+      "name": "Snehaa Sri B P ",
+      "role": "Design Team Lead",
+      "domain": "Design",
+      "department": "AIDS • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-22",
+      "name": "KANISHKA R ",
+      "role": "Design Executive",
+      "domain": "Design",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-23",
+      "name": "Mridula B",
+      "role": "Design Executive",
+      "domain": "Design",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },   {
+      "id": "tm-24",
+      "name": "Ashwin K ",
+      "role": "Editorial Head",
+      "domain": "Editorial",
+      "department": "CSE • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-25",
+      "name": "Surya Narayanan M V ",
+      "role": "Editorial Executive",
+      "domain": "Editorial",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+    {
+      "id": "tm-26",
+      "name": "Harini Sree K",
+      "role": "Sponsorship Lead",
+      "domain": "Sponsorship",
+      "department": "AIDS • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+{
+      "id": "tm-27",
+      "name": "Sanjana.S",
+      "role": "Sponsorship Executive",
+      "domain": "Sponsorship",
+      "department": "AIDS • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+{
+      "id": "tm-28",
+      "name": "Hasini.V.G",
+      "role": "Sponsorship Executive",
+      "domain": "Sponsorship",
+      "department": "CSE • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+{
+      "id": "tm-29",
+      "name": "Reshika.J",
+      "role": "Sponsorship Executive",
+      "domain": "Sponsorship",
+      "department": "AIDS • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+{
+      "id": "tm-30",
+      "name": "Monisha T ",
+      "role": "Treasurer",
+      "domain": "Core",
+      "department": "CSE • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+{
+      "id": "tm-31",
+      "name": "Priyadharshini R",
+      "role": "Joint Secretary",
+      "domain": "Core",
+      "department": "AIDS • 2nd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    },
+{
+      "id": "tm-32",
+      "name": "Priyadharshini K ",
+      "role": "General Secretary",
+      "domain": "Core",
+      "department": "AIDS • 3rd Year",
+      "photo": "",
+      "linkedin": "https://linkedin.com/in/placeholder-8",
+      "github": "https://github.com/placeholder-8"
+    }
+  ]
+}

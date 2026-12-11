@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#05080F"/>
+  <rect x="40" y="40" width="720" height="370" rx="18" fill="#0D1528" stroke="#1E90FF" stroke-width="2"/>
+  <circle cx="385" cy="175" r="46" stroke="#22D3EE" stroke-width="4"/>
+  <line x1="418" y1="208" x2="460" y2="250" stroke="#39FF14" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="305" text-anchor="middle" fill="#F1F5F9" font-family="sans-serif" font-size="26" font-weight="700" letter-spacing="2">DIGITAL FORENSICS &amp; IR LAB</text>
+  <text x="400" y="342" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="16">MEMORY TRIAGE • PACKET ANALYSIS • INCIDENT RESPONSE</text>
+</svg>

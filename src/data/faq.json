@@ -1,0 +1,27 @@
+[
+  {
+    "id": "faq-1",
+    "question": "Who can join CYBER HUB Club?",
+    "answer": "Any student from any department or year with an interest in cybersecurity, networking, programming, or technology is welcome. No prior hacking experience is required."
+  },
+  {
+    "id": "faq-2",
+    "question": "Is there any membership fee to join?",
+    "answer": "No! Joining the CYBER HUB community, attending our weekly workshops, and participating in campus meetups are completely free for students."
+  },
+  {
+    "id": "faq-3",
+    "question": "How do I become a part of the Core Team or Technical Squads?",
+    "answer": "Core team recruitment opens at the start of each academic semester. Join our WhatsApp community first—announcements for applications, mini-challenges, and interviews are posted there."
+  },
+  {
+    "id": "faq-4",
+    "question": "Do I need a high-end laptop for workshops and CTFs?",
+    "answer": "Not at all. Most labs run in the browser or lightweight VMs, and we also provide access to campus lab workstations during offline bootcamps."
+  },
+  {
+    "id": "faq-5",
+    "question": "Can industry speakers or alumni collaborate with the club?",
+    "answer": "Yes! We love hosting guest lectures, career panels, and sponsored CTF tracks. Reach out using the contact form on this page or email us directly."
+  }
+]

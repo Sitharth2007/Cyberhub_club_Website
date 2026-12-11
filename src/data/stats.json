@@ -1,0 +1,23 @@
+[
+  {
+    "id": "members",
+    "label": "Active Members",
+    "value": 32,
+    "suffix": "+",
+    "icon": "Users"
+  },
+  {
+    "id": "events",
+    "label": "Teams",
+    "value": 7,
+    "suffix": "+",
+    "icon": "CalendarCheck"
+  },
+  {
+    "id": "years",
+    "label": "Years Active",
+    "value": 6,
+    "suffix": "+",
+    "icon": "ShieldCheck"
+  }
+]

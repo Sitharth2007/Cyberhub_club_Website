@@ -1,0 +1,26 @@
+{
+  "clubName": "CYBER HUB Club",
+  "shortName": "CYBER HUB",
+  "tagline": "SECURE • CONNECT • INNOVATE • TRANSFORM",
+  "description": "A student-led college cybersecurity and technology community building ethical hackers, resilient systems, and tomorrow's security leaders.",
+  "collegeName": "Department of Computer Science & Engineering, Horizon Institute of Technology",
+  "email": "cyberhub@svce.ac.in",
+  "phones": [
+    { "label": "President", "number": "+91 98765 43210" },
+    { "label": "Vice President", "number": "+91 91234 56789" },
+    { "label": "Chair Person", "number": "+91 63749 97429"}
+  ],
+  "address": "Sri Venkateswara College of Engineering, Pennalur, Sriperumbudur, Tamil Nadu – 602117",
+  "mapUrl": "https://maps.app.goo.gl/4xZ37SpMtx3sQzYVA",
+  "mapEmbedUrl": "",
+  "socials": {
+    "instagram": "https://instagram.com/cyberhub_club_placeholder",
+    "linkedin": "https://linkedin.com/company/cyberhub-club-placeholder"
+  },
+  "typingPhrases": [
+    "Learn Security",
+    "Hack Ethically",
+    "Build Together",
+    "Defend Systems"
+  ]
+}

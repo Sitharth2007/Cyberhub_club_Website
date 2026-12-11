@@ -1,0 +1,108 @@
+{
+  "whoWeAre": {
+    "title": "Building a Resilient Cyber Generation on Campus",
+    "paragraphs": [
+      "CYBER HUB is a student-driven technical club established to create an engaging environment for students interested in technology, cybersecurity and innovation. We aim to bridge the gap between classroom learning and practical experience by organizing interactive workshops, technical competitions, webinars and collaborative projects.",
+      "Our club encourages students to explore emerging technologies, develop problem-solving abilities and build confidence through hands-on activities. We bring together individuals with different interests and skill levels, creating a community where knowledge is shared and ideas are transformed into action.",
+      "At CYBER HUB, we believe technology is not just about learning concepts but also about applying them creatively, responsibly and effectively. Together, we aim to learn, innovate and grow."
+    ],
+    "photos": [
+      {
+        "src": "/images/about/club-lab.svg",
+        "alt": "CYBER HUB members collaborating in the campus security lab"
+      },
+      {
+        "src": "/images/about/club-ctf.svg",
+        "alt": "Students competing at the annual CYBER HUB CTF challenge"
+      }
+    ]
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "To empower students with technical knowledge, practical skills and innovative thinking through collaborative learning and meaningful technological experiences."
+  },
+  "vision": {
+    "title": "Our Vision",
+    "description": "To build a vibrant community of technology enthusiasts who contribute to a smarter, safer and more innovative digital future."
+  },
+  "objectives": [
+    "1. Promote awareness and understanding of cybersecurity and emerging technologies.",
+    "2. Provide hands-on technical learning opportunities.",
+    "3. Encourage innovation, creativity and problem-solving.",
+    "4. Organize inter-college technical competitions and events.",
+    "5. Connect students with industry professionals and experts.",
+    "6. Build teamwork, leadership and communication skills."
+  ],
+  "focusDomains": [
+    {
+      "title": "Cybersecurity",
+      "description": "Understanding digital threats, security awareness and ethical security practices.",
+      "icon": "ShieldAlert"
+    },
+    {
+      "title": "Web Security",
+      "description": "Exploring secure web applications and common web vulnerabilities.",
+      "icon": "GlobeLock"
+    },
+    {
+      "title": "Networking",
+      "description": "Learning computer networks, communication systems and network fundamentals.",
+      "icon": "Network"
+    },
+    {
+      "title": "Digital Forensics",
+      "description": "Understanding digital evidence and investigation concepts.",
+      "icon": "SearchCode"
+    },
+    {
+      "title": "Cloud Security",
+      "description": "Exploring cloud technologies, data protection and secure infrastructure.",
+      "icon": "CloudCog"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "description":"Discovering AI-powered technologies and intelligent applications."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2023",
+      "title": "The Beginning",
+      "description": "CYBER HUB was established with a vision to encourage technological learning and collaboration."
+    },
+    {
+      "year": "2024",
+      "title": "Growing Together",
+      "description": "Expanded student participation through technical activities and knowledge-sharing sessions."
+    },
+    {
+      "year": "2025",
+      "title": "New Opportunities",
+      "description": "Introduced workshops, webinars and inter-college technical events."
+    },
+    {
+      "year": "2026",
+      "title": "Innovation & Collaboration",
+      "description": "Focused on technical challenges, career-oriented learning and building a stronger technology community."
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Top 5 Finalists — National Inter-College CTF",
+      "detail": "CYBER HUB Red Squad placed 4th out of 180+ university teams nationwide."
+    },
+    {
+      "title": "Best Technical Club Award",
+      "detail": "Recognized for hosting 38+ high-impact technical sessions and campus cyber safety drives."
+    },
+    {
+      "title": "15+ Responsible Disclosures",
+      "detail": "Student researchers identified and helped patch critical bugs via coordinated disclosure programs."
+    }
+  ],
+  "facultyMessage": {
+    "name": "Dr. Faculty Coordinator Name",
+    "designation": "Faculty Coordinator, CYBER HUB Club • Dept. of CSE",
+    "quote": "CYBER HUB exemplifies what student-led technical education should look like: curiosity backed by discipline, ethics, and real engineering rigor. I am proud to watch our students grow into confident security professionals."
+  }
+}

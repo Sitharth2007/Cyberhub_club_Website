@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   CYBER HUB CLUB — Paper & Ink Cyber Theme Variables
+   Update these RGB triplets to customize the entire site palette in one place.
+   ========================================================================== */
+:root {
+  --color-bg: 246 245 241;            /* #F6F5F1 warm off-white */
+  --color-bg-alt: 236 234 227;        /* #ECEAE3 alt section */
+  --color-surface: 255 255 255;       /* #FFFFFF card/surface */
+  --color-border: 217 214 204;        /* #D9D6CC border/divider */
+
+  --color-ink: 11 27 43;              /* #0B1B2B headings */
+  --color-text: 31 42 55;             /* #1F2A37 primary text */
+  --color-text-secondary: 74 85 101;  /* #4A5565 secondary text */
+  --color-muted: 123 133 148;         /* #7B8594 muted token */
+
+  --color-primary: 21 88 214;         /* #1558D6 Cyber Blue */
+  --color-primary-hover: 14 68 170;   /* #0E44AA hover & soft-blue ink */
+  --color-green: 23 138 74;           /* #178A4A Hub Green */
+  --color-green-ink: 15 95 51;        /* #0F5F33 soft-green ink */
+  --color-blue-soft: 225 234 251;     /* #E1EAFB soft blue fill */
+  --color-green-soft: 221 243 228;    /* #DDF3E4 soft green fill */
+
+  --color-dark-panel: 7 17 31;        /* #07111F footer, loader, dark panel */
+  --color-on-dark: 232 238 245;       /* #E8EEF5 text on dark panel */
+  --color-dark-blue: 59 130 246;      /* #3B82F6 dark panel blue accent */
+  --color-dark-green: 57 255 20;      /* #39FF14 dark panel neon green */
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text));
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle paper scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F5F1;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D6CC;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1558D6;
+}
+
+@layer components {
+  .paper-card {
+    background-color: rgb(var(--color-surface));
+    border: 1px solid rgb(var(--color-border));
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(11, 27, 43, 0.08);
+  }
+
+  .paper-card-hover {
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+
+  .paper-card-hover:hover {
+    transform: translateY(-2px);
+    border-color: rgb(var(--color-primary));
+  }
+
+  .paper-btn-primary {
+    background-color: rgb(var(--color-primary));
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(11, 27, 43, 0.08);
+    transition: background-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .paper-btn-primary:hover {
+    background-color: rgb(var(--color-primary-hover));
+  }
+
+  .paper-dot-bg {
+    background-image: radial-gradient(rgba(11, 27, 43, 0.11) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+/* Visible accessible focus ring */
+:focus-visible {
+  outline: 2px solid #1558D6;
+  outline-offset: 2px;
+}

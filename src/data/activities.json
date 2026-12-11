@@ -1,0 +1,44 @@
+[
+  {
+    "id": "workshops",
+    "title": "Workshops",
+    "description": "Weekly hands-on labs covering Linux hardening, OWASP Top 10, packet analysis, and secure coding practices.",
+    "icon": "Terminal",
+    "accent": "blue"
+  },
+  {
+    "id": "ctfs",
+    "title": "CTFs",
+    "description": "Jeopardy and attack-defense Capture The Flag competitions designed to sharpen real-world offensive and defensive skills.",
+    "icon": "Flag",
+    "accent": "green"
+  },
+  {
+    "id": "guest-lectures",
+    "title": "Guest Lectures",
+    "description": "Fireside chats and technical talks with industry SOC analysts, red teamers, and security architects.",
+    "icon": "Mic",
+    "accent": "blue"
+  },
+  {
+    "id": "hackathons",
+    "title": "Hackathons",
+    "description": "24-hour cyber innovation sprints where student teams prototype security tools, AI defenders, and privacy apps.",
+    "icon": "Cpu",
+    "accent": "green"
+  },
+  {
+    "id": "mentorship",
+    "title": "Mentorship",
+    "description": "Peer-to-peer roadmaps, certification study circles, and guided preparation for security internships.",
+    "icon": "Compass",
+    "accent": "blue"
+  },
+  {
+    "id": "projects",
+    "title": "Projects",
+    "description": "Open-source campus tools, vulnerability scanners, and collaborative security research led by core squads.",
+    "icon": "Code2",
+    "accent": "green"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "test-1",
+    "name": "Vishal K",
+    "role": "2nd Year CSE • Sophomore",
+    "quote": "CYBER HUB gave me my first real CTF teammates and the confidence to crack my summer security engineering internship."
+  },
+  {
+    "id": "test-2",
+    "name": "Charulatha Srinivasan",
+    "role": "2rd Year CSE • CTF Player",
+    "quote": "The weekend workshops turn intimidating topics like reverse engineering and packet inspection into practical, fun challenges."
+  },
+  {
+    "id": "test-3",
+    "name": "Sitharth A",
+    "role": "3rd Year CSE • Tech Lead",
+    "quote": "I joined knowing zero Linux commands. Six months later, I built a network scanner with my mentorship squad."
+  }
+]

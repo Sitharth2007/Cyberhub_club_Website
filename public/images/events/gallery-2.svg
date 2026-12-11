@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#05080F"/>
+  <rect x="32" y="32" width="736" height="436" rx="16" fill="#0A1020" stroke="#39FF14" stroke-width="2"/>
+  <rect x="160" y="110" width="480" height="190" rx="10" fill="#0D1528" stroke="#22D3EE" stroke-width="2"/>
+  <text x="400" y="210" text-anchor="middle" fill="#39FF14" font-family="monospace" font-size="26">FLAG{CYBER_HUB_WINNERS}</text>
+  <text x="400" y="365" text-anchor="middle" fill="#F1F5F9" font-family="sans-serif" font-size="24" font-weight="700">EVENT GALLERY PLACEHOLDER #2</text>
+  <text x="400" y="400" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="15">Teams demoing &amp; pitching security builds</text>
+</svg>

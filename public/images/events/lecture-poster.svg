@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#05080F"/>
+  <rect x="40" y="40" width="720" height="370" rx="18" fill="#0D1528" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="400" cy="175" r="56" stroke="#1E90FF" stroke-width="3" fill="#05080F"/>
+  <path d="M372 185 C372 165 428 165 428 185" stroke="#39FF14" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="400" cy="155" r="16" stroke="#22D3EE" stroke-width="3"/>
+  <text x="400" y="285" text-anchor="middle" fill="#F1F5F9" font-family="sans-serif" font-size="28" font-weight="700" letter-spacing="2">CLOUD &amp; DEVSECOPS BRIEFING</text>
+  <text x="400" y="325" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="16" letter-spacing="2">INDUSTRY GUEST LECTURE • CYBER HUB</text>
+</svg>
