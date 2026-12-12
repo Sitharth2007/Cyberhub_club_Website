@@ -1,8 +1,9 @@
-import React, { Suspense, lazy, useState } from 'react';
+import React, { Suspense, lazy, useCallback, useEffect, useRef, useState } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import { LOADER_SESSION_KEY } from './config/constants';
 import { CyberBackground } from './components/common/CyberBackground';
+import { ErrorBoundary } from './components/common/ErrorBoundary';
 import { Navbar } from './components/common/Navbar';
 import { Footer } from './components/common/Footer';
 import { FloatingJoinButton } from './components/common/FloatingJoinButton';
@@ -30,14 +31,45 @@ function AppShell() {
     return isHomeRoute && !hasSeenLoader;
   });
 
-  const handleLoaderComplete = () => {
+  const handleLoaderComplete = useCallback(() => {
     try {
       window.sessionStorage.setItem(LOADER_SESSION_KEY, 'true');
     } catch {
       // Ignore storage failures in restricted browsing modes
     }
+    document.body.style.overflow = '';
+    document.documentElement.style.overflow = '';
     setShowLoader(false);
-  };
+  }, []);
+
+  const prevShowLoaderRef = useRef(showLoader);
+
+  useEffect(() => {
+    if (prevShowLoaderRef.current && !showLoader) {
+      let cancelled = false;
+      const refreshLayout = () => {
+        if (!cancelled) {
+          window.dispatchEvent(new Event('resize'));
+        }
+      };
+
+      const rafId = requestAnimationFrame(() => {
+        requestAnimationFrame(refreshLayout);
+      });
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(refreshLayout).catch(() => {});
+      }
+
+      prevShowLoaderRef.current = false;
+      return () => {
+        cancelled = true;
+        cancelAnimationFrame(rafId);
+      };
+    }
+    prevShowLoaderRef.current = showLoader;
+    return undefined;
+  }, [showLoader]);
 
   return (
     <div className="relative flex min-h-screen flex-col bg-bg text-text">
@@ -48,18 +80,20 @@ function AppShell() {
       <Navbar />
 
       <main className="relative z-10 flex-1">
-        <Suspense fallback={<RouteFallback />}>
-          <AnimatePresence mode="wait">
-            <Routes location={location} key={location.pathname}>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/about" element={<AboutPage />} />
-              <Route path="/team" element={<TeamPage />} />
-              <Route path="/events" element={<EventsPage />} />
-              <Route path="/contact" element={<ContactPage />} />
-              <Route path="*" element={<NotFoundPage />} />
-            </Routes>
-          </AnimatePresence>
-        </Suspense>
+        <ErrorBoundary>
+          <Suspense fallback={<RouteFallback />}>
+            <AnimatePresence mode="wait" initial={false}>
+              <Routes location={location} key={location.pathname}>
+                <Route path="/" element={<HomePage />} />
+                <Route path="/about" element={<AboutPage />} />
+                <Route path="/team" element={<TeamPage />} />
+                <Route path="/events" element={<EventsPage />} />
+                <Route path="/contact" element={<ContactPage />} />
+                <Route path="*" element={<NotFoundPage />} />
+              </Routes>
+            </AnimatePresence>
+          </Suspense>
+        </ErrorBoundary>
       </main>
 
       <Footer />

@@ -1,9 +1,10 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 import { useIsMobile } from '../../hooks/useIsMobile';
 import { Squares } from '../reactbits/Squares';
+import HoloMosaic from '../reactbits/HoloMosaic';
 
 /**
  * Full-screen 5-stage dark (#07111F) loading sequence with React Bits Squares background:
@@ -21,6 +22,8 @@ export function LoadingScreen({ onComplete }) {
   const [stage, setStage] = useState(1);
   const [progress, setProgress] = useState(0);
   const [exiting, setExiting] = useState(false);
+  const onCompleteRef = useRef(onComplete);
+  onCompleteRef.current = onComplete;
 
   const particles = useMemo(
     () =>
@@ -41,7 +44,7 @@ export function LoadingScreen({ onComplete }) {
       setProgress(100);
       const quickTimer = setTimeout(() => {
         setExiting(true);
-        setTimeout(onComplete, 200);
+        setTimeout(() => onCompleteRef.current?.(), 200);
       }, 600);
       return () => clearTimeout(quickTimer);
     }
@@ -82,15 +85,19 @@ export function LoadingScreen({ onComplete }) {
     );
     timers.push(
       setTimeout(() => {
-        onComplete();
+        document.body.style.overflow = '';
+        document.documentElement.style.overflow = '';
+        onCompleteRef.current?.();
       }, 4400)
     );
 
     return () => {
       timers.forEach(clearTimeout);
       if (rafId) cancelAnimationFrame(rafId);
+      document.body.style.overflow = '';
+      document.documentElement.style.overflow = '';
     };
-  }, [onComplete, prefersReduced]);
+  }, [prefersReduced]);
 
   return (
     <motion.div
@@ -102,16 +109,40 @@ export function LoadingScreen({ onComplete }) {
       transition={{ duration: 0.3, ease: 'easeOut' }}
       className="fixed inset-0 z-50 flex flex-col items-center justify-center overflow-hidden bg-dark-panel px-4 text-on-dark select-none"
     >
-      {/* React Bits subtle animated grid background (disabled on small screens for mobile perf) */}
+      {/* React Bits subtle animated grid & HoloMosaic background (disabled on small screens for mobile perf) */}
       {!isMobile && (
         <div className="pointer-events-none absolute inset-0 opacity-75">
-          <Squares
-            direction="diagonal"
-            speed={0.35}
-            squareSize={48}
-            borderColor="rgba(59, 130, 246, 0.14)"
-            hoverFillColor="rgba(57, 255, 20, 0.08)"
+          <HoloMosaic
+            color="#07111F"
+            metalColor="#3B82F6"
+            spectrum="cool"
+            lightMode={false}
+            tileSize={1.1}
+            gap={0.08}
+            scatter={0.3}
+            tilt={0.35}
+            saturation={0.15}
+            intensity={1.15}
+            ripple={0.6}
+            glitter={0.75}
+            sheen={0.7}
+            grain={0.06}
+            speed={0.45}
+            opacity={0.45}
+            intro={!prefersReduced}
+            paused={prefersReduced}
+            mouseInteraction={!prefersReduced}
+            flipOnClick={false}
           />
+          <div className="absolute inset-0 opacity-65">
+            <Squares
+              direction="diagonal"
+              speed={0.35}
+              squareSize={48}
+              borderColor="rgba(59, 130, 246, 0.14)"
+              hoverFillColor="rgba(57, 255, 20, 0.08)"
+            />
+          </div>
         </div>
       )}
 

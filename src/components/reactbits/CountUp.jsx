@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { useInView, useMotionValue, useSpring } from 'framer-motion';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 
@@ -30,6 +30,13 @@ export function CountUp({
   });
 
   const isInView = useInView(ref, { once: true, margin: '0px' });
+  const [forceStart, setForceStart] = useState(prefersReduced);
+
+  useEffect(() => {
+    if (prefersReduced || forceStart) return undefined;
+    const timer = setTimeout(() => setForceStart(true), 1500);
+    return () => clearTimeout(timer);
+  }, [prefersReduced, forceStart]);
 
   const getDecimalPlaces = (num) => {
     const str = num.toString();
@@ -69,7 +76,7 @@ export function CountUp({
   useEffect(() => {
     if (prefersReduced) return undefined;
 
-    if (isInView && startWhen) {
+    if ((isInView || forceStart) && startWhen) {
       if (typeof onStart === 'function') onStart();
 
       const timeoutId = setTimeout(() => {
@@ -86,7 +93,7 @@ export function CountUp({
       };
     }
     return undefined;
-  }, [isInView, startWhen, motionValue, direction, from, to, delay, onStart, onEnd, duration, prefersReduced]);
+  }, [isInView, forceStart, startWhen, motionValue, direction, from, to, delay, onStart, onEnd, duration, prefersReduced]);
 
   useEffect(() => {
     if (prefersReduced) return undefined;

@@ -10,7 +10,7 @@ import {
   useSpring,
   useTransform,
   useVelocity
-} from 'motion/react';
+} from 'framer-motion';
 
 const smootherstep = t => t * t * t * (t * (t * 6 - 15) + 10);
 

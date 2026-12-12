@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   Target,
@@ -45,6 +45,13 @@ function getDomainIcon(domain) {
 
 export default function AboutPage() {
   const prefersReduced = useReducedMotion();
+  const [forceVisible, setForceVisible] = useState(prefersReduced);
+
+  useEffect(() => {
+    if (prefersReduced || forceVisible) return undefined;
+    const timer = setTimeout(() => setForceVisible(true), 1500);
+    return () => clearTimeout(timer);
+  }, [prefersReduced, forceVisible]);
   const clubName = cleanText(siteData.clubName) || 'CYBER HUB Club';
 
   useDocumentTitle(
@@ -113,8 +120,9 @@ export default function AboutPage() {
         <section className="grid gap-6 md:grid-cols-2">
           <motion.div
             initial={prefersReduced ? false : { opacity: 0, x: -18 }}
+            animate={forceVisible ? { opacity: 1, x: 0 } : undefined}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.1 }}
             transition={{ duration: 0.45, ease: 'easeOut' }}
           >
             <GlassCard className="h-full p-7 sm:p-8">
@@ -132,8 +140,9 @@ export default function AboutPage() {
 
           <motion.div
             initial={prefersReduced ? false : { opacity: 0, x: 18 }}
+            animate={forceVisible ? { opacity: 1, x: 0 } : undefined}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.1 }}
             transition={{ duration: 0.45, delay: 0.08, ease: 'easeOut' }}
           >
             <GlassCard className="h-full p-7 sm:p-8">
@@ -240,8 +249,9 @@ export default function AboutPage() {
                           ? false
                           : { opacity: 0, x: isLeft ? -18 : 18, y: 16 }
                       }
+                      animate={forceVisible ? { opacity: 1, x: 0, y: 0 } : undefined}
                       whileInView={{ opacity: 1, x: 0, y: 0 }}
-                      viewport={{ once: true, amount: 0.2 }}
+                      viewport={{ once: true, amount: 0.1 }}
                       transition={{ duration: 0.45, delay: idx * 0.08, ease: 'easeOut' }}
                       className={`relative flex flex-col sm:flex-row ${
                         isLeft ? 'sm:justify-start' : 'sm:justify-end'

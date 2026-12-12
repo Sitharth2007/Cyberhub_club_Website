@@ -57,18 +57,25 @@ export function BlurText({
       setInView(true);
       return undefined;
     }
-    if (!ref.current) return undefined;
+    const fallbackTimer = setTimeout(() => setInView(true), 1500);
+    if (!ref.current || typeof IntersectionObserver === 'undefined') {
+      setInView(true);
+      return () => clearTimeout(fallbackTimer);
+    }
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
           setInView(true);
-          observer.unobserve(ref.current);
+          if (ref.current) observer.unobserve(ref.current);
         }
       },
       { threshold, rootMargin }
     );
     observer.observe(ref.current);
-    return () => observer.disconnect();
+    return () => {
+      clearTimeout(fallbackTimer);
+      observer.disconnect();
+    };
   }, [threshold, rootMargin, prefersReduced]);
 
   const defaultFrom = useMemo(

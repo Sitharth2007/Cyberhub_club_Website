@@ -192,6 +192,9 @@ export function HeroSection() {
               />
             )}
 
+            {/* ElectricLogo WebGL2 outline & arc effect */}
+            
+
             <motion.img
               src="/logo.png"
               alt={`${clubName} Emblem`}
