@@ -19,11 +19,11 @@
   },
   "mission": {
     "title": "Our Mission",
-    "description": "To empower students with technical knowledge, practical skills and innovative thinking through collaborative learning and meaningful technological experiences."
+    "description": "To empower students with practical technical knowledge, promote cybersecurity awareness and encourage innovation through hands-on learning, collaborative projects and engaging technical activities."
   },
   "vision": {
     "title": "Our Vision",
-    "description": "To build a vibrant community of technology enthusiasts who contribute to a smarter, safer and more innovative digital future."
+    "description": "To build a knowledgeable and innovative student community that contributes to a safer digital world through technological excellence, creativity and responsible digital practices."
   },
   "objectives": [
     "1. Promote awareness and understanding of cybersecurity and emerging technologies.",
@@ -64,28 +64,6 @@
       "description":"Discovering AI-powered technologies and intelligent applications."
     }
   ],
-  "timeline": [
-    {
-      "year": "2023",
-      "title": "The Beginning",
-      "description": "CYBER HUB was established with a vision to encourage technological learning and collaboration."
-    },
-    {
-      "year": "2024",
-      "title": "Growing Together",
-      "description": "Expanded student participation through technical activities and knowledge-sharing sessions."
-    },
-    {
-      "year": "2025",
-      "title": "New Opportunities",
-      "description": "Introduced workshops, webinars and inter-college technical events."
-    },
-    {
-      "year": "2026",
-      "title": "Innovation & Collaboration",
-      "description": "Focused on technical challenges, career-oriented learning and building a stronger technology community."
-    }
-  ],
   "achievements": [
     {
       "title": "Top 5 Finalists — National Inter-College CTF",
@@ -101,8 +79,8 @@
     }
   ],
   "facultyMessage": {
-    "name": "Dr. Faculty Coordinator Name",
-    "designation": "Faculty Coordinator, CYBER HUB Club • Dept. of CSE",
+    "name": "Dr. M. Suresh Kumar",
+    "designation": "Associate Professor(SVCE), CYBER HUB Club • Dept. of CSE",
     "quote": "CYBER HUB exemplifies what student-led technical education should look like: curiosity backed by discipline, ethics, and real engineering rigor. I am proud to watch our students grow into confident security professionals."
   }
 }

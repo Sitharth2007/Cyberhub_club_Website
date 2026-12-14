@@ -2,12 +2,12 @@
   "facultyAdvisors": [
     {
       "id": "2693371984",
-      "name": "Dr. Suresh Kumar ",
+      "name": "Dr. M. Suresh Kumar ",
       "role": "Associate Professor",
       "department": "Department of Computer Science & Engineering",
-      "bio": "",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-faculty-1"
+      "bio": "Guiding innovation, inspiring curiosity, and shaping the next generation of cybersecurity leaders.",
+      "photo": "images/team/sureshkumar.png",
+      "linkedin": "https://www.linkedin.com/in/dr-suresh-kumar-m-443515100/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B%2FEWR%2BEAKSeiki9gJ1ChmCw%3D%3D"
     },
     {
       "id": "2645681985",
@@ -15,8 +15,8 @@
       "role": "Associate Professor",
       "department": "Department of Computer Science and Engineering",
       "bio": "Mentors the club's cloud security and digital forensics squads alongside lab infrastructure.",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-faculty-2"
+      "photo": "images/team/poorani_s.png",
+      "linkedin": "https://www.linkedin.com/in/poorani-s-501a73123/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B7C%2BSuSNCSTqovN4JrCG%2FEg%3D%3D"
     }
   ],
   "coreTeam": [
@@ -24,19 +24,20 @@
       "id": "tm-1",
       "name": "Ajay Krishnan",
       "role": "President",
+      "bio":"Think like a hacker, defend like a guardian, innovate for a safer digital world.",
       "domain": "Core",
       "department": "CSE • 4th Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-1"
+      "photo": "images/team/Ajay_Club President.jpeg",
+      "linkedin": "https://www.linkedin.com/in/ajay-m-3416961b3?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": "tm-2",
       "name": "Fuzayl Ameen",
       "role": "Vice President",
+      "bio":"Exploring the unknown, challenging vulnerabilities, and securing the digital future.",
       "domain": "Core",
       "department": "CSE • 4th Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-2"
+      "photo": "images/team/Fuzayl Ameen.jpeg"
     },
     {
       "id": "tm-3",
@@ -44,9 +45,9 @@
       "role": "Technical Director",
       "domain": "Core",
       "department": "CSE • 4th Year",
-      "photo": " /images/team/Amirtha_Varshini.jpeg",
-      "linkedin": "https://linkedin.com/in/placeholder-3",
-      "github": "https://github.com/placeholder-3"
+      "photo": " images/team/Amirtha_Varshini.jpeg",
+      "linkedin": "https://www.linkedin.com/in/amirtha-varshini-1403aa321?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Driven by innovation, powered by curiosity, and inspired to create impact."
     },
     {
       "id": "tm-4",
@@ -54,8 +55,8 @@
       "role": "Chairperson",
       "domain": "Core",
       "department": "CSE • 4th Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-4"
+      "photo": "images/team/Abhijit - Cyberhub.jpeg",
+      "linkedin": "https://www.linkedin.com/in/abijith-prashanth-064206321?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": "tm-5",
@@ -63,8 +64,8 @@
       "role": "Vice Chairperson",
       "domain": "Core",
       "department": "CSE • 4th Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-5"
+      "photo": "images/team/muthuveeran_chairperson.jpeg",
+      "linkedin": "https://www.linkedin.com/in/muthuveeran-d-999a8a452?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": "tm-6",
@@ -73,7 +74,7 @@
       "domain": "Core",
       "department": "CSE • 4th Year",
       "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-6"
+      "bio": "Fearless in curiosity, relentless in learning, and driven to make the digital world safer."
     },
     {
       "id": "tm-7",
@@ -91,9 +92,9 @@
       "role": "Technical Executive",
       "domain": "Tech",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Vishal- tech executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/vishal-d-cse-6024aa383",
+      "bio":"Turning curiosity into innovation, one line of code at a time."
     },
     {
       "id": "tm-10",
@@ -101,19 +102,19 @@
       "role": "Technical Executive",
       "domain": "Tech",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/charulathaa-tech executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/charulathaa-srinivas-091213383?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "If you believe, You can achieve success!"
     },
     {
       "id": "tm-11",
-      "name": "Aswin",
+      "name": "Aswin Kumar V",
       "role": "Technical Executive",
       "domain": "Tech",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Aswin-tech executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/aswin-kumar-v",
+      "bio": "The deeper the roots, the less the tree fears the storm."
     },
     {
       "id": "tm-12",
@@ -121,18 +122,18 @@
       "role": "Technical Executive",
       "domain": "Tech",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Killivalavan.jpeg",
+      "linkedin": "https://www.linkedin.com/in/killivalavan-g-ba1174382",
+      "bio": "I don't just follow technology; I explore possibilities beyond it."
     },{
       "id": "tm-13",
       "name": "Ghoutham Ravichandran ",
       "role": "Marketing Team Lead",
       "domain": "Marketing",
       "department": "CSE • 3rd Year",
-      "photo": "",
+      "photo": "images/team/Ghoutham Ravichandar - Marketing Team Lead.jpeg",
       "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "bio": "It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward"
     },
     {
       "id": "tm-14",
@@ -140,9 +141,9 @@
       "role": "Marketing Executive",
       "domain": "Marketing",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/sreesha - marketing executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/sreesha-s-746632383",
+      "bio": "Curious by nature, driven by ambition, and always striving to turn possibilities into achievements"
     },
     {
       "id": "tm-15",
@@ -150,9 +151,9 @@
       "role": "Marketing Executive",
       "domain": "Marketing",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/athiya badar - marketing executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/athiya-badar-b45b4a395?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Marketing with passion, connecting with purpose"
     },
     {
       "id": "tm-16",
@@ -160,9 +161,9 @@
       "role": "Marketing Executive",
       "domain": "Marketing",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Aadithya - marketing executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/aadithya-k-85a30b440/",
+      "bio": "Understanding needs, building solutions, creating value"
     },
     {
       "id": "tm-17",
@@ -170,9 +171,9 @@
       "role": "Content Team Lead",
       "domain": "Content",
       "department": "AIDS • 3rd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Maareshwari - Content Executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/mareeshwari-m-341544331",
+      "bio": "Quietly ambitious, endlessly curious, and determined to create my own success."
     },
     {
       "id": "tm-18",
@@ -180,9 +181,9 @@
       "role": "Content Executive",
       "domain": "Content",
       "department": "AIDS • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Harshitha - content executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/harsitha-dev-vendhan-89a20a384?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Quietly ambitious, constantly evolving, and determined to create a life of purpose"
     },
     {
       "id": "tm-19",
@@ -190,9 +191,9 @@
       "role": "Content Executive",
       "domain": "Content",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/yaashika N.jpeg",
+      "linkedin": "https://www.linkedin.com/in/yaashika-n-66700b3aa?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Quietly ambitious, constantly evolving, and determined to create a life of purpose"
     },
     {
       "id": "tm-20",
@@ -200,9 +201,9 @@
       "role": "Content Executive",
       "domain": "Content",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Lavanya J.jpeg",
+      "linkedin": "https://www.linkedin.com/in/lavanya-j-5574b0383?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Creating meaning through words, and impact through ideas."
     },
     {
       "id": "tm-21",
@@ -210,9 +211,9 @@
       "role": "Design Team Lead",
       "domain": "Design",
       "department": "AIDS • 3rd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/snehaa sri.jpeg",
+      "linkedin": "https://www.linkedin.com/in/snehaa-sri-b-p-b3b062327?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "bio": "Creating Waves, Not Designs"
     },
     {
       "id": "tm-22",
@@ -220,9 +221,9 @@
       "role": "Design Executive",
       "domain": "Design",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Kanishka-Design Executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/kanishka-r-a-740a03406?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Creativity is not just about thinking differently; it's about turning ideas into reality"
     },
     {
       "id": "tm-23",
@@ -230,9 +231,9 @@
       "role": "Design Executive",
       "domain": "Design",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/B Mridula - Design Executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/mridula-b-239a90390?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Curious mind, creative soul, and always growing."
     },   {
       "id": "tm-24",
       "name": "Ashwin K ",
@@ -249,9 +250,9 @@
       "role": "Editorial Executive",
       "domain": "Editorial",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Surya narayanan - editorial executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/surya-narayanan-m-v-6b2356385?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Frames, pacing, and the right cut at the right second"
     },
     {
       "id": "tm-26",
@@ -259,9 +260,9 @@
       "role": "Sponsorship Lead",
       "domain": "Sponsorship",
       "department": "AIDS • 3rd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/harini sree - sponsorship lead.jpeg",
+      "linkedin": "https://www.linkedin.com/in/harini-sree-k-967554331",
+      "bio": "Making things happen behind the scenes"
     },
 {
       "id": "tm-27",
@@ -269,9 +270,9 @@
       "role": "Sponsorship Executive",
       "domain": "Sponsorship",
       "department": "AIDS • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Sanjana-Sponsor Executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/sanjana-s-08b643383?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "I may not have everything figured out, but I'm always willing to learn and improve."
     },
 {
       "id": "tm-28",
@@ -279,9 +280,9 @@
       "role": "Sponsorship Executive",
       "domain": "Sponsorship",
       "department": "CSE • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Hasini VJ - Sponsor ship Executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/hasini-v-g-8463ab384",
+      "bio": "Driven by curiosity, powered by innovation, and inspired to create impact."
     },
 {
       "id": "tm-29",
@@ -289,9 +290,9 @@
       "role": "Sponsorship Executive",
       "domain": "Sponsorship",
       "department": "AIDS • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Reshika - sponsorship Executive.jpeg",
+      "linkedin": "https://www.linkedin.com/in/reshika-j-826ba0450?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "An ordinary soul with extraordinary dreams, a curious mind, and a heart that refuses to give up."
     },
 {
       "id": "tm-30",
@@ -299,9 +300,9 @@
       "role": "Treasurer",
       "domain": "Core",
       "department": "CSE • 3rd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/monisha.jpeg",
+      "linkedin": "http://linkedin.com/in/monisha-t-cse-a53760327/",
+      "bio": "Believe in yourself, trust your journey, and never let temporary obstacles stop you from becoming the person you aspire to be."
     },
 {
       "id": "tm-31",
@@ -309,9 +310,9 @@
       "role": "Joint Secretary",
       "domain": "Core",
       "department": "AIDS • 2nd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Priyadharshini R.jpeg",
+      "linkedin": "https://www.linkedin.com/in/priyadharshini-ramanujam-671425389",
+      "bio": "Dedicated to coordinating club activities, supporting team initiatives, and fostering collaboration as Joint Secretary of CyberHub."
     },
 {
       "id": "tm-32",
@@ -319,9 +320,9 @@
       "role": "General Secretary",
       "domain": "Core",
       "department": "AIDS • 3rd Year",
-      "photo": "",
-      "linkedin": "https://linkedin.com/in/placeholder-8",
-      "github": "https://github.com/placeholder-8"
+      "photo": "images/team/Priyadharshini K.jpeg",
+      "linkedin": "https://www.linkedin.com/in/priyadharshini-k-b59254417?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "bio": "Making Every Move Count"
     }
   ]
 }

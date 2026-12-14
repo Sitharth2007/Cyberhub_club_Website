@@ -1,22 +1,92 @@
 [
   {
-    "year": "2023",
-    "title": "The Beginning",
-    "description": "CYBER HUB was established with a vision to encourage technological learning and collaboration."
+    "year": "11-07-2020",
+    "title": "CYBE-NAR",
+    "description": "A multi-day cybersecurity-focused event designed to introduce participants to the evolving world of cyber threats, security practices, and emerging technologies."
   },
   {
-    "year": "2024",
-    "title": "Growing Together",
-    "description": "Expanded student participation through technical activities and knowledge-sharing sessions."
+    "year": "23 September 2020",
+    "title": "QuizBox 1.0",
+    "description": "An interactive technical quiz competition that encouraged students to test their knowledge, improve logical thinking, and challenge themselves through engaging questions."
   },
   {
-    "year": "2025",
-    "title": "New Opportunities",
-    "description": "Introduced workshops, webinars and inter-college technical events."
+    "year": "19 April 2022",
+    "title": "QuizBox 2.0",
+    "description": "The second edition of CyberHub's technical quiz competition, providing students with an opportunity to showcase their technical knowledge and problem-solving abilities."
   },
   {
-    "year": "2026",
-    "title": "Innovation & Collaboration",
-    "description": "Focused on technical challenges, career-oriented learning and building a stronger technology community."
+    "year": "28 May 2022",
+    "title": " CYBE-NAR 2.0",
+    "description": "The second edition of CYBE-NAR, bringing cybersecurity enthusiasts together to explore important concepts in cybersecurity and develop awareness of digital security."
+  },
+  {
+    "year": "10 November 2022",
+    "title": "Club Inauguration 2022–23",
+    "description": "The official inauguration of CyberHub for the academic year 2022–23, marking the beginning of another year of technical activities, collaborative learning, and cybersecurity initiatives."
+  },
+  {
+    "year": "15 March 2023",
+    "title": "QuizBox '23",
+    "description": "An engaging quiz competition conducted to encourage technical curiosity, enhance knowledge, and promote healthy competition among students."
+  },
+  {
+    "year": "10 October 2023 ",
+    "title": "Club Inauguration 2023–24",
+    "description": "The inauguration ceremony for the academic year 2023–24, celebrating the beginning of a new chapter of innovation, technical exploration, and cybersecurity activities."
+  },
+  {
+    "year": "17 December 2023",
+    "title": "QuizBox 3.0",
+    "description": "The third edition of QuizBox, continuing CyberHub's initiative to promote technical knowledge, analytical thinking, and interactive learning through quizzes."
+  },
+  {
+    "year": "4 March 2024",
+    "title": "Tech Talk on Embedded Systems Security",
+    "description": "An insightful technical session focused on embedded systems security, introducing participants to potential vulnerabilities, security challenges, and the importance of protecting embedded devices."
+  },
+  {
+    "year": "21 March 2024",
+    "title": "MemeJam",
+    "description": "A creative and entertaining event that brought technology and humour together, encouraging students to express their creativity through memes and explore the lighter side of the tech community."
+  },
+  {
+    "year": "6 August 2024",
+    "title": "Club Inauguration 2024–25",
+    "description": "The official inauguration of CyberHub for the academic year 2024–25, setting the stage for new technical initiatives, knowledge-sharing sessions, and hands-on cybersecurity experiences."
+  },
+  {
+    "year": "9 November 2024",
+    "title": "CTF Seminar and Hands-on Sessions",
+    "description": "An introductory session on Capture The Flag (CTF) competitions, familiarising participants with cybersecurity concepts, common CTF domains, and practical problem-solving approaches."
+  },
+  {
+    "year": "11 November 2024",
+    "title": "Online CTF Competition",
+    "description": "An online cybersecurity competition where participants explored security challenges and applied their technical and analytical skills to solve CTF-based problems."
+  },
+  {
+    "year": "18 January 2025 ",
+    "title": "CYBENAR 3.0",
+    "description": "The third edition of CYBENAR, bringing together technology enthusiasts to explore cybersecurity concepts, gain technical insights, and strengthen their understanding of the digital security landscape."
+  },
+  {
+    "year": "29 January–1 February 2025",
+    "title": " MemeJam 2.0",
+    "description": "The second edition of MemeJam, providing a creative platform for students to showcase their humour, originality, and creativity through technology-inspired memes."
+  },
+  {
+    "year": "26 March 2025",
+    "title": "Valedictory Ceremony",
+    "description": "A concluding ceremony celebrating the achievements, contributions, and memorable experiences of CyberHub members throughout the academic year 2024–25."
+  },
+  {
+    "year": "14 August 2026 ",
+    "title": " Club Inauguration 2026–27",
+    "description": "The inauguration of CyberHub for the academic year 2026–27, marking the beginning of a new journey filled with cybersecurity exploration, technical innovation, collaborative learning, and exciting initiatives."
+  },
+  {
+    "year": "3 October 2026",
+    "title": "Cryptic Tide",
+    "description": "A cybersecurity-themed event designed to challenge participants' logical thinking, technical knowledge, and problem-solving abilities through engaging and cryptic challenges."
   }
 ]
