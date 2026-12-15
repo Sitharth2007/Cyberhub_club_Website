@@ -3,6 +3,7 @@ import { ChevronLeft, ChevronRight, Quote } from 'lucide-react';
 import testimonialsData from '../../data/testimonials.json';
 import { cleanText } from '../../utils/dataHelpers';
 import { GlassCard } from '../common/GlassCard';
+import { Reveal } from '../common/RevealSection';
 
 /**
  * Member testimonials slider. Automatically hidden if testimonials.json has no valid quotes.
@@ -32,16 +33,17 @@ export function TestimonialsSlider() {
   return (
     <section className="py-16 sm:py-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-10 text-center">
+        <Reveal className="mb-10 text-center">
           <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-primary">
             Community Voices
           </p>
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             Member Stories
           </h2>
-        </div>
+        </Reveal>
 
-        <GlassCard hover={false} className="relative p-6 sm:p-10">
+        <Reveal delay={0.08}>
+          <GlassCard hover={false} className="relative p-6 sm:p-10">
           <Quote className="mb-4 h-9 w-9 text-primary/40" aria-hidden="true" />
           <blockquote className="text-base leading-relaxed text-text sm:text-xl">
             &ldquo;{current.quote}&rdquo;
@@ -82,6 +84,7 @@ export function TestimonialsSlider() {
             )}
           </div>
         </GlassCard>
+        </Reveal>
       </div>
     </section>
   );

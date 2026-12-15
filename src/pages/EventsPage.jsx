@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router-dom';
 import React, { useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Search, CalendarX2, MessageCircle } from 'lucide-react';
@@ -35,6 +36,7 @@ const CATEGORY_MATCH_MAP = {
 
 export default function EventsPage() {
   const prefersReduced = useReducedMotion();
+  const navigate = useNavigate();
   const clubName = cleanText(siteData.clubName) || 'CYBER HUB Club';
   const whatsappLink = cleanText(siteData.whatsappLink) || WHATSAPP_LINK;
 
@@ -181,22 +183,26 @@ export default function EventsPage() {
           >
             <AnimatePresence mode="popLayout">
               {displayedEvents.map((event) => (
-                <motion.div
-                  key={event.id}
-                  layout={!prefersReduced}
-                  initial={prefersReduced ? false : { opacity: 0, y: 12 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={prefersReduced ? { opacity: 0 } : { opacity: 0, y: -8 }}
-                  transition={{ duration: prefersReduced ? 0 : 0.3, ease: 'easeOut' }}
-                  className="h-full"
-                >
-                  <EventCard
-                    event={event}
-                    isUpcoming={activeTab === 'upcoming'}
-                    isNextUpcoming={activeTab === 'upcoming' && event.id === nextUpcomingId}
-                    onOpenGallery={(evt) => setGalleryEvent(evt)}
-                  />
-                </motion.div>
+                <div
+              role="link"
+              tabIndex={0}
+              aria-label={`View details for ${cleanText(event.title)}`}
+              onClick={(e) => {
+                if (e.target.closest('a, button')) return; // keep Register / View Gallery buttons working
+                navigate(`/events/${event.id}`);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && e.target === e.currentTarget) navigate(`/events/${event.id}`);
+              }}
+              className="h-full cursor-pointer rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+            >
+              <EventCard
+                event={event}
+                isUpcoming={activeTab === 'upcoming'}
+                isNextUpcoming={activeTab === 'upcoming' && event.id === nextUpcomingId}
+                onOpenGallery={(evt) => setGalleryEvent(evt)}
+              />
+            </div>
               ))}
             </AnimatePresence>
           </motion.div>

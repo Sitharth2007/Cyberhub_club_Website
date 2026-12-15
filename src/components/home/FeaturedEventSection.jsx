@@ -4,6 +4,7 @@ import { Calendar, Clock, MapPin, ExternalLink, ArrowRight, ShieldCheck } from '
 import eventsData from '../../data/events.json';
 import { cleanText, isValidDateStr, splitAndSortEvents } from '../../utils/dataHelpers';
 import { GlassCard } from '../common/GlassCard';
+import { Reveal } from '../common/RevealSection';
 import { CountdownTimer } from '../events/CountdownTimer';
 
 /**
@@ -33,7 +34,7 @@ export function FeaturedEventSection() {
   return (
     <section className="border-y border-border bg-bg-alt py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+        <Reveal className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-green-ink">
               Next Up
@@ -49,9 +50,10 @@ export function FeaturedEventSection() {
             <span>Explore all events</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
-        </div>
+        </Reveal>
 
-        <GlassCard hover={false} className="overflow-hidden">
+        <Reveal delay={0.08}>
+          <GlassCard hover={false} className="overflow-hidden">
           <div className="grid items-center lg:grid-cols-12">
             <div className="relative h-64 overflow-hidden border-b border-border bg-dark-panel lg:col-span-5 lg:h-full lg:min-h-[320px] lg:border-b-0 lg:border-r">
               {hasPoster ? (
@@ -134,6 +136,7 @@ export function FeaturedEventSection() {
             </div>
           </div>
         </GlassCard>
+        </Reveal>
       </div>
     </section>
   );

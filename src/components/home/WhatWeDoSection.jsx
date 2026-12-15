@@ -3,6 +3,7 @@ import { Terminal, Flag, Mic, Cpu, Compass, Code2 } from 'lucide-react';
 import activitiesData from '../../data/activities.json';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 import { BrandWordmark } from '../common/BrandWordmark';
+import { Reveal, RevealGroup, RevealItem } from '../common/RevealSection';
 import SpotlightCard from '../reactbits/SpotlightCard';
 
 const ICON_MAP = {
@@ -23,7 +24,7 @@ export function WhatWeDoSection() {
   return (
     <section className="py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <Reveal className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-primary">
             Core Pillars
           </p>
@@ -33,37 +34,38 @@ export function WhatWeDoSection() {
           <p className="mt-3 text-text-secondary">
             From beginner-friendly Linux bootcamps to high-stakes national CTFs, explore how we learn and build together.
           </p>
-        </div>
+        </Reveal>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <RevealGroup className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {activitiesData.map((item) => {
             const Icon = ICON_MAP[item.icon] || Terminal;
             return (
-              <SpotlightCard
-                key={item.id}
-                spotlightColor="rgba(21, 88, 214, 0.12)"
-                intensity={1}
-                borderGlow={0.6}
-                className={`flex h-full flex-col !p-6 ${
-                  prefersReduced ? '' : 'transition-transform duration-200 hover:-translate-y-0.5'
-                }`}
-                style={{
-                  '--spotlight-card-surface': '#FFFFFF',
-                  '--spotlight-card-border': '#D9D6CC',
-                  '--spotlight-card-shadow': '0 1px 2px rgba(11, 27, 43, 0.08)'
-                }}
-              >
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg border border-primary/20 bg-blue-soft text-primary-hover">
-                  <Icon className="h-6 w-6" />
-                </div>
-                <h3 className="font-display text-lg font-bold text-ink">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-text-secondary">
-                  {item.description}
-                </p>
-              </SpotlightCard>
+              <RevealItem key={item.id} className="h-full">
+                <SpotlightCard
+                  spotlightColor="rgba(21, 88, 214, 0.12)"
+                  intensity={1}
+                  borderGlow={0.6}
+                  className={`flex h-full flex-col !p-6 ${
+                    prefersReduced ? '' : 'transition-transform duration-200 hover:-translate-y-0.5'
+                  }`}
+                  style={{
+                    '--spotlight-card-surface': '#FFFFFF',
+                    '--spotlight-card-border': '#D9D6CC',
+                    '--spotlight-card-shadow': '0 1px 2px rgba(11, 27, 43, 0.08)'
+                  }}
+                >
+                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg border border-primary/20 bg-blue-soft text-primary-hover">
+                    <Icon className="h-6 w-6" />
+                  </div>
+                  <h3 className="font-display text-lg font-bold text-ink">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-text-secondary">
+                    {item.description}
+                  </p>
+                </SpotlightCard>
+              </RevealItem>
             );
           })}
-        </div>
+        </RevealGroup>
       </div>
     </section>
   );

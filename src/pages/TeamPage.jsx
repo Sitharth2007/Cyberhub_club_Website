@@ -8,7 +8,7 @@ import { cleanText } from '../utils/dataHelpers';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { PageTransition } from '../components/common/PageTransition';
-import { RevealSection } from '../components/common/RevealSection';
+import { RevealGroup, RevealItem, RevealSection } from '../components/common/RevealSection';
 import { BrandWordmark } from '../components/common/BrandWordmark';
 import { GlassCard } from '../components/common/GlassCard';
 import { MemberCard } from '../components/team/MemberCard';
@@ -90,11 +90,13 @@ export default function TeamPage() {
                 Faculty Advisors
               </h2>
             </div>
-            <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
+            <RevealGroup className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
               {faculty.map((advisor) => (
-                <MemberCard key={advisor.id} member={advisor} large />
+                <RevealItem key={advisor.id} className="h-full">
+                  <MemberCard member={advisor} large />
+                </RevealItem>
               ))}
-            </div>
+            </RevealGroup>
           </RevealSection>
         )}
 
@@ -178,11 +180,13 @@ export default function TeamPage() {
                 Notable Alumni
               </h2>
             </div>
-            <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <RevealGroup className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {alumni.map((alum) => (
-                <MemberCard key={alum.id} member={alum} />
+                <RevealItem key={alum.id} className="h-full">
+                  <MemberCard member={alum} />
+                </RevealItem>
               ))}
-            </div>
+            </RevealGroup>
           </RevealSection>
         )}
 

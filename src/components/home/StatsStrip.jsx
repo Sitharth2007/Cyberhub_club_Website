@@ -2,6 +2,7 @@ import React from 'react';
 import { Users, CalendarCheck, Terminal, ShieldCheck } from 'lucide-react';
 import statsData from '../../data/stats.json';
 import { GlassCard } from '../common/GlassCard';
+import { RevealGroup, RevealItem } from '../common/RevealSection';
 import { CountUp } from '../reactbits/CountUp';
 
 const ICON_MAP = {
@@ -62,11 +63,13 @@ export function StatsStrip() {
   return (
     <section aria-label="Club statistics" className="py-8">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className={`grid grid-cols-2 gap-4 lg:gap-6 ${gridColsClass}`}>
+        <RevealGroup className={`grid grid-cols-2 gap-4 lg:gap-6 ${gridColsClass}`}>
           {visibleStats.map((item) => (
-            <StatItem key={item.id} item={item} />
+            <RevealItem key={item.id}>
+              <StatItem item={item} />
+            </RevealItem>
           ))}
-        </div>
+        </RevealGroup>
       </div>
     </section>
   );

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import SpotlightCard from '../components/reactbits/SpotlightCard';
 import { motion } from 'framer-motion';
 import {
   Target,
@@ -20,7 +21,7 @@ import { cleanText } from '../utils/dataHelpers';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { PageTransition } from '../components/common/PageTransition';
-import { RevealSection } from '../components/common/RevealSection';
+import { RevealGroup, RevealItem, RevealSection } from '../components/common/RevealSection';
 import { BrandWordmark } from '../components/common/BrandWordmark';
 import { GlassCard } from '../components/common/GlassCard';
 
@@ -166,9 +167,10 @@ export default function AboutPage() {
               <h2 className="font-display text-2xl font-bold text-ink sm:text-3xl">
                 Core Objectives
               </h2>
-              <ul className="mt-6 grid gap-4 md:grid-cols-2">
+              <RevealGroup as="ul" className="mt-6 grid gap-4 md:grid-cols-2">
                 {aboutData.objectives.map((item, idx) => (
-                  <li
+                  <RevealItem
+                    as="li"
                     key={idx}
                     className="flex items-start gap-3 rounded-lg border border-border bg-bg p-4"
                   >
@@ -176,9 +178,9 @@ export default function AboutPage() {
                     <span className="text-sm leading-relaxed text-text sm:text-base">
                       {item}
                     </span>
-                  </li>
+                  </RevealItem>
                 ))}
-              </ul>
+              </RevealGroup>
             </GlassCard>
           </RevealSection>
         )}
@@ -195,27 +197,39 @@ export default function AboutPage() {
               </h2>
             </div>
 
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {aboutData.focusDomains.map((domain) => {
+            <RevealGroup className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {aboutData.focusDomains.map((domain, idx) => {
                 const Icon = getDomainIcon(domain);
                 return (
-                  <GlassCard
+                  <RevealItem
                     key={domain.title}
-                    className="group p-6 transition-all duration-200 hover:shadow-md"
+                    className="h-full"
                   >
-                    <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg border border-primary/20 bg-blue-soft text-primary-hover transition-colors duration-200 group-hover:border-primary group-hover:bg-primary group-hover:text-white">
-                      <Icon className="h-6 w-6" />
-                    </div>
-                    <h3 className="font-display text-lg font-bold text-ink">
-                      {domain.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-text-secondary">
-                      {domain.description}
-                    </p>
-                  </GlassCard>
+                    <SpotlightCard
+                      spotlightColor="rgba(21, 88, 214, 0.12)"
+                      intensity={1}
+                      borderGlow={0.6}
+                      className="group flex h-full flex-col !p-6 transition-all duration-200 hover:-translate-y-0.5"
+                      style={{
+                        '--spotlight-card-surface': '#FFFFFF',
+                        '--spotlight-card-border': '#D9D6CC',
+                        '--spotlight-card-shadow': '0 1px 2px rgba(11, 27, 43, 0.08)'
+                      }}
+                    >
+                      <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg border border-primary/20 bg-blue-soft text-primary-hover transition-colors duration-200 group-hover:border-primary group-hover:bg-primary group-hover:text-white">
+                        <Icon className="h-6 w-6" />
+                      </div>
+                      <h3 className="font-display text-lg font-bold text-ink">
+                        {domain.title}
+                      </h3>
+                      <p className="mt-2 text-sm leading-relaxed text-text-secondary">
+                        {domain.description}
+                      </p>
+                    </SpotlightCard>
+                  </RevealItem>
                 );
               })}
-            </div>
+            </RevealGroup>
           </RevealSection>
         )}
 
@@ -295,17 +309,19 @@ export default function AboutPage() {
                 Club Achievements
               </h2>
             </div>
-            <div className="grid gap-6 md:grid-cols-3">
+            <RevealGroup className="grid gap-6 md:grid-cols-3">
               {achievements.map((ach) => (
-                <GlassCard key={ach.title} className="p-6">
-                  <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-green-soft text-green-ink">
-                    <Award className="h-5 w-5" />
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-ink">{ach.title}</h3>
-                  <p className="mt-2 text-sm text-text-secondary">{ach.detail}</p>
-                </GlassCard>
+                <RevealItem key={ach.title} className="h-full">
+                  <GlassCard className="h-full p-6">
+                    <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-green-soft text-green-ink">
+                      <Award className="h-5 w-5" />
+                    </div>
+                    <h3 className="font-display text-lg font-bold text-ink">{ach.title}</h3>
+                    <p className="mt-2 text-sm text-text-secondary">{ach.detail}</p>
+                  </GlassCard>
+                </RevealItem>
               ))}
-            </div>
+            </RevealGroup>
           </RevealSection>
         )}
 

@@ -38,7 +38,7 @@ export function HeroSection() {
       <img
         src={HERO_IMAGE}
         alt={`${clubName} members group photo`}
-        fetchPriority="high"
+        fetchpriority="high"
         decoding="async"
         className="absolute inset-0 -z-20 h-full w-full object-cover object-[center_22%]"
         onError={(e) => {

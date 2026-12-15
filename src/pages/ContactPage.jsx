@@ -19,7 +19,7 @@ import { cleanText, hasValue } from '../utils/dataHelpers';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { PageTransition } from '../components/common/PageTransition';
-import { RevealSection } from '../components/common/RevealSection';
+import { RevealGroup, RevealItem, RevealSection } from '../components/common/RevealSection';
 import { BrandWordmark } from '../components/common/BrandWordmark';
 import { GlassCard } from '../components/common/GlassCard';
 
@@ -258,47 +258,49 @@ export default function ContactPage() {
               </p>
             </div>
 
-            <div className="space-y-3">
+            <RevealGroup className="space-y-3">
               {faqData.map((faq) => {
                 const isOpen = openFaq === faq.id;
                 return (
-                  <GlassCard key={faq.id} hover={false} className="w-full overflow-hidden">
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(isOpen ? null : faq.id)}
-                      aria-expanded={isOpen}
-                      className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left text-base font-semibold text-ink transition hover:text-primary"
-                    >
-                      <span>{faq.question}</span>
-                      <ChevronDown
-                        className={`h-5 w-5 shrink-0 text-primary transition-transform duration-200 ${
-                          isOpen ? 'rotate-180' : ''
-                        }`}
-                      />
-                    </button>
+                  <RevealItem key={faq.id}>
+                    <GlassCard hover={false} className="w-full overflow-hidden">
+                      <button
+                        type="button"
+                        onClick={() => setOpenFaq(isOpen ? null : faq.id)}
+                        aria-expanded={isOpen}
+                        className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left text-base font-semibold text-ink transition hover:text-primary"
+                      >
+                        <span>{faq.question}</span>
+                        <ChevronDown
+                          className={`h-5 w-5 shrink-0 text-primary transition-transform duration-200 ${
+                            isOpen ? 'rotate-180' : ''
+                          }`}
+                        />
+                      </button>
 
-                    <AnimatePresence initial={false}>
-                      {isOpen && (
-                        <motion.div
-                          initial={prefersReduced ? false : { height: 0, opacity: 0 }}
-                          animate={{ height: 'auto', opacity: 1 }}
-                          exit={prefersReduced ? { opacity: 0 } : { height: 0, opacity: 0 }}
-                          transition={{
-                            duration: prefersReduced ? 0 : 0.25,
-                            ease: 'easeOut'
-                          }}
-                          className="overflow-hidden"
-                        >
-                          <div className="border-t border-border bg-bg/60 px-6 py-4 text-sm leading-relaxed text-text-secondary sm:text-base">
-                            {faq.answer}
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  </GlassCard>
+                      <AnimatePresence initial={false}>
+                        {isOpen && (
+                          <motion.div
+                            initial={prefersReduced ? false : { height: 0, opacity: 0 }}
+                            animate={{ height: 'auto', opacity: 1 }}
+                            exit={prefersReduced ? { opacity: 0 } : { height: 0, opacity: 0 }}
+                            transition={{
+                              duration: prefersReduced ? 0 : 0.25,
+                              ease: 'easeOut'
+                            }}
+                            className="overflow-hidden"
+                          >
+                            <div className="border-t border-border bg-bg/60 px-6 py-4 text-sm leading-relaxed text-text-secondary sm:text-base">
+                              {faq.answer}
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </GlassCard>
+                  </RevealItem>
                 );
               })}
-            </div>
+            </RevealGroup>
           </RevealSection>
         )}
       </div>
